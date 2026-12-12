@@ -56,7 +56,7 @@ The following boxes were enumerated directly and each forms one component:
 ### Caveats
 
 - The 4×4 result rests on one implementation, `engine grow`. It agrees exactly with brute force on 3×3 and 3×4 at every height, and with brute force on the 4×4 h = 2 count (6,990 failing top sets). A second, independent check of the 4×4 h = 3 step has not yet been done. That check is either brute-force `engine lemma 4 4 3 1,2`, which should report 180 sets and 84,528 tilings, or a separate implementation.
-- Runs for 3×5, 3×6, 4×5 and 3×7 were in progress at the time of this commit. Partial output is in `grow_runs.txt`.
+- Runs for 3×5, 3×6, 4×5 and 3×7 were stopped for lack of memory: 3×5 finished h = 1, 2 and was stopped during h = 3; the others never started. Partial output is in `grow_runs.txt`.
 - These results have not been peer reviewed.
 
 ## Reproducing
@@ -76,5 +76,6 @@ python -B verify_lemma.py 3 3 4 2 6       # independent Python check of the 3x3 
 - `verify_lemma.py`: independent verifier. It shares no code with the engine.
 - `log.md`: work log containing every run, the literature notes and the proof details.
 - `verify_334.txt` and `grow_runs.txt`: raw outputs.
+- `FULL_PROOF_PROMPT.md`: self-contained brief for attempting the full problem (all boxes).
 
 Produced with Claude Code (Claude Opus 5.5).
