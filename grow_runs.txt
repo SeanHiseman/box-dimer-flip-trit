@@ -1,0 +1,10 @@
+== grow 4 4 8
+h=1: 10012 unresolved tilings over 5700 top sets
+h=2: 365913 unresolved tilings over 6990 top sets (0 in the full box B_2); 2950063 starts, 2630692 searches, 1112098687 tilings explored
+h=3: 84528 unresolved tilings over 180 top sets (0 in the full box B_3); 23102455 starts, 23018524 searches, 2414031582 tilings explored
+h=4: 0 unresolved tilings over 0 top sets (0 in the full box B_4); 555760 starts, 555760 searches, 95171519 tilings explored
+F_4 is empty: lemma holds with window height 4
+  (1395s)
+== grow 3 5 8
+h=1: 5096 unresolved tilings over 3054 top sets
+h=2: 907861 unresolved tilings over 6391 top sets (14320 in the full box B_2); 907861 starts, 49299 searches, 10040641 tilings explored
